@@ -3,6 +3,16 @@
   "data": [
     {
       "id": "Printful Blog-0",
+      "title": "18 Part-time business ideas to start alongside a full-time job",
+      "summary": "Compare 18 part-time business ideas by initial investment, skills, and trade-offs, plus how to start one without quitting your full-time job....",
+      "date": "December 2, 2026",
+      "category": "Platform Update",
+      "readTime": "1 min read",
+      "source": "Printful Blog",
+      "url": "https://www.printful.com/blog/part-time-business-ideas"
+    },
+    {
+      "id": "Printful Blog-1",
       "title": "Print on Demand vs bulk printing: Which model fits your brand?",
       "summary": "Compare Print on Demand vs bulk printing on upfront costs, unit prices, and inventory risk, and see when a hybrid model makes the most sense for your brand....",
       "date": "November 27, 2026",
@@ -12,7 +22,7 @@
       "url": "https://www.printful.com/blog/print-on-demand-vs-bulk-printing"
     },
     {
-      "id": "Printful Blog-1",
+      "id": "Printful Blog-2",
       "title": "Best places to sell art online: Ultimate guide for 2027",
       "summary": "Find the best place to sell art online in 2027. Compare POD platforms, eCommerce tools, and marketplaces for selling art prints and originals....",
       "date": "November 27, 2026",
@@ -22,7 +32,7 @@
       "url": "https://www.printful.com/blog/best-place-to-sell-art"
     },
     {
-      "id": "Printful Blog-2",
+      "id": "Printful Blog-3",
       "title": "11 oz vs 15 oz mug: Which size to sell in 2026",
       "summary": "Compare 11 oz vs 15 oz mug dimensions, capacity, price, and print area. Learn which mug size to list first in your Printful store and when to add the 15 oz....",
       "date": "November 27, 2026",
@@ -32,7 +42,7 @@
       "url": "https://www.printful.com/blog/11-oz-vs-15-oz-mug"
     },
     {
-      "id": "Printful Blog-3",
+      "id": "Printful Blog-4",
       "title": "Types of logos: 8 Styles with examples and how to choose",
       "summary": "Explore 8 different types of logos, from wordmarks to emblems, with famous examples and tips to choose the right logo style for your brand....",
       "date": "November 26, 2026",
@@ -40,18 +50,8 @@
       "readTime": "1 min read",
       "source": "Printful Blog",
       "url": "https://www.printful.com/blog/types-of-logos"
-    },
-    {
-      "id": "Printful Blog-4",
-      "title": "18 Hat embroidery ideas to sell in 2026",
-      "summary": "Discover 18 hat embroidery ideas, from logos, monograms, and dates to 3D puff lettering and nature designs, plus tips for embroidering hats....",
-      "date": "November 26, 2026",
-      "category": "Platform Update",
-      "readTime": "1 min read",
-      "source": "Printful Blog",
-      "url": "https://www.printful.com/blog/hat-embroidery-ideas"
     }
   ],
-  "lastUpdated": "2026-12-02T07:26:40.901Z",
+  "lastUpdated": "2026-12-03T09:40:37.817Z",
   "source": "RSS feeds (GitHub Actions)"
 }
