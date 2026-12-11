@@ -3,6 +3,26 @@
   "data": [
     {
       "id": "Printful Blog-0",
+      "title": "What is brand awareness? Definition, examples, and how to build it",
+      "summary": "Learn what brand awareness is, why it matters for small businesses, how to measure it, and 10 practical strategies to get people to remember your brand....",
+      "date": "December 11, 2026",
+      "category": "Platform Update",
+      "readTime": "1 min read",
+      "source": "Printful Blog",
+      "url": "https://www.printful.com/blog/what-is-brand-awareness"
+    },
+    {
+      "id": "Printful Blog-1",
+      "title": "18 Home-based business ideas you can start with low costs",
+      "summary": "Looking for home-based business ideas? Compare 18 options, from Print on Demand to pet sitting, with startup costs, trade-offs, and a checklist to start....",
+      "date": "December 11, 2026",
+      "category": "Platform Update",
+      "readTime": "1 min read",
+      "source": "Printful Blog",
+      "url": "https://www.printful.com/blog/home-based-business-ideas"
+    },
+    {
+      "id": "Printful Blog-2",
       "title": "What is merch? Definition, examples, and how to sell it",
       "summary": "Learn what merch means, from band tees to licensed TV show products, plus the most popular types of merch and how to sell merch online with Print on Demand. ...",
       "date": "December 10, 2026",
@@ -12,7 +32,7 @@
       "url": "https://www.printful.com/blog/what-is-merch"
     },
     {
-      "id": "Printful Blog-1",
+      "id": "Printful Blog-3",
       "title": "15 Best AI SEO tools for every task and budget",
       "summary": "Compare the best AI SEO tools for keyword research, content optimization, rank tracking, and AI search visibility, with free options and trade-offs....",
       "date": "December 7, 2026",
@@ -22,7 +42,7 @@
       "url": "https://www.printful.com/blog/top-ai-seo-tools"
     },
     {
-      "id": "Printful Blog-2",
+      "id": "Printful Blog-4",
       "title": "Types of blankets: A guide to materials, styles, and uses",
       "summary": "Explore the different types of blankets by material and style, from cotton and wool to fleece and sherpa, plus how to choose, care for, and sell your own. ...",
       "date": "December 3, 2026",
@@ -30,28 +50,8 @@
       "readTime": "1 min read",
       "source": "Printful Blog",
       "url": "https://www.printful.com/blog/types-of-blankets"
-    },
-    {
-      "id": "Printful Blog-3",
-      "title": "How to post products on social media without losing reach",
-      "summary": "Learn how to post products on social media without losing reach: lead with value, pick formats that don’t feel like ads, and match each platform’s rules....",
-      "date": "December 3, 2026",
-      "category": "Platform Update",
-      "readTime": "1 min read",
-      "source": "Printful Blog",
-      "url": "https://www.printful.com/blog/how-to-post-products-on-social-media"
-    },
-    {
-      "id": "Printful Blog-4",
-      "title": "From law student to women’s cycling apparel brand on Shopify",
-      "summary": "Tegan Phillips turned bike trips into women’s cycling apparel. See how Printful helped her test designs fast, sell worldwide, and build a creative career....",
-      "date": "December 3, 2026",
-      "category": "Platform Update",
-      "readTime": "1 min read",
-      "source": "Printful Blog",
-      "url": "https://www.printful.com/blog/law-student-to-womens-cycling-apparel-on-shopify"
     }
   ],
-  "lastUpdated": "2026-12-11T00:56:10.322Z",
+  "lastUpdated": "2026-12-11T17:27:05.064Z",
   "source": "RSS feeds (GitHub Actions)"
 }
