@@ -3,6 +3,26 @@
   "data": [
     {
       "id": "Printful Blog-0",
+      "title": "20 Recruiting swag ideas candidates will actually use",
+      "summary": "Discover 20 recruiting swag ideas for career fairs and campus events, from apparel to desk gear, plus tips on budget, branding, and what candidates keep....",
+      "date": "December 14, 2026",
+      "category": "Platform Update",
+      "readTime": "1 min read",
+      "source": "Printful Blog",
+      "url": "https://www.printful.com/blog/recruiting-swag-ideas"
+    },
+    {
+      "id": "Printful Blog-1",
+      "title": "How to make t-shirt designs: The complete step-by-step guide",
+      "summary": "Learn how to make t-shirt designs step by step: find ideas, pick the right shirt, compare printing methods, prep your file, and test before you sell or wear....",
+      "date": "December 14, 2026",
+      "category": "Platform Update",
+      "readTime": "1 min read",
+      "source": "Printful Blog",
+      "url": "https://www.printful.com/blog/how-to-create-a-t-shirt-design"
+    },
+    {
+      "id": "Printful Blog-2",
       "title": "What is brand awareness? Definition, examples, and how to build it",
       "summary": "Learn what brand awareness is, why it matters for small businesses, how to measure it, and 10 practical strategies to get people to remember your brand....",
       "date": "December 11, 2026",
@@ -12,7 +32,7 @@
       "url": "https://www.printful.com/blog/what-is-brand-awareness"
     },
     {
-      "id": "Printful Blog-1",
+      "id": "Printful Blog-3",
       "title": "18 Home-based business ideas you can start with low costs",
       "summary": "Looking for home-based business ideas? Compare 18 options, from Print on Demand to pet sitting, with startup costs, trade-offs, and a checklist to start....",
       "date": "December 11, 2026",
@@ -22,7 +42,7 @@
       "url": "https://www.printful.com/blog/home-based-business-ideas"
     },
     {
-      "id": "Printful Blog-2",
+      "id": "Printful Blog-4",
       "title": "What is merch? Definition, examples, and how to sell it",
       "summary": "Learn what merch means, from band tees to licensed TV show products, plus the most popular types of merch and how to sell merch online with Print on Demand. ...",
       "date": "December 10, 2026",
@@ -30,28 +50,8 @@
       "readTime": "1 min read",
       "source": "Printful Blog",
       "url": "https://www.printful.com/blog/what-is-merch"
-    },
-    {
-      "id": "Printful Blog-3",
-      "title": "15 Best AI SEO tools for every task and budget",
-      "summary": "Compare the best AI SEO tools for keyword research, content optimization, rank tracking, and AI search visibility, with free options and trade-offs....",
-      "date": "December 7, 2026",
-      "category": "Platform Update",
-      "readTime": "1 min read",
-      "source": "Printful Blog",
-      "url": "https://www.printful.com/blog/top-ai-seo-tools"
-    },
-    {
-      "id": "Printful Blog-4",
-      "title": "Types of blankets: A guide to materials, styles, and uses",
-      "summary": "Explore the different types of blankets by material and style, from cotton and wool to fleece and sherpa, plus how to choose, care for, and sell your own. ...",
-      "date": "December 3, 2026",
-      "category": "Platform Update",
-      "readTime": "1 min read",
-      "source": "Printful Blog",
-      "url": "https://www.printful.com/blog/types-of-blankets"
     }
   ],
-  "lastUpdated": "2026-12-14T05:59:48.640Z",
+  "lastUpdated": "2026-12-15T01:04:17.925Z",
   "source": "RSS feeds (GitHub Actions)"
 }
