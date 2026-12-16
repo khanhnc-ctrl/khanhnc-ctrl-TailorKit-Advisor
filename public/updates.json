@@ -3,6 +3,16 @@
   "data": [
     {
       "id": "Printful Blog-0",
+      "title": "Is dropshipping legal? What every seller needs to know",
+      "summary": "Yes, dropshipping is legal, but you still need to follow tax, licensing, consumer protection, and IP rules. Learn the requirements and how to stay compliant....",
+      "date": "December 16, 2026",
+      "category": "Platform Update",
+      "readTime": "1 min read",
+      "source": "Printful Blog",
+      "url": "https://www.printful.com/blog/is-dropshipping-legal"
+    },
+    {
+      "id": "Printful Blog-1",
       "title": "12 Best websites to sell items online for free",
       "summary": "Compare the best websites to sell items online for free, from local marketplaces to free eCommerce platforms and resale apps....",
       "date": "December 15, 2026",
@@ -12,7 +22,7 @@
       "url": "https://www.printful.com/blog/websites-to-sell-items-online-for-free"
     },
     {
-      "id": "Printful Blog-1",
+      "id": "Printful Blog-2",
       "title": "How to make band merch: Design, print, and sell merch fans love",
       "summary": "Learn how to make band merch, from designing shirts fans love to choosing a printing method, pricing it right, and selling online and at your live shows. ...",
       "date": "December 15, 2026",
@@ -22,7 +32,7 @@
       "url": "https://www.printful.com/blog/how-to-create-band-merch"
     },
     {
-      "id": "Printful Blog-2",
+      "id": "Printful Blog-3",
       "title": "How to sell photography prints in 2026: A complete guide for photographers",
       "summary": "Learn how to sell photography prints online in 2026. Compare photo selling websites, pick print products, price your work, and fulfill orders with Print on Demand....",
       "date": "December 15, 2026",
@@ -32,7 +42,7 @@
       "url": "https://www.printful.com/blog/how-to-sell-photography-prints"
     },
     {
-      "id": "Printful Blog-3",
+      "id": "Printful Blog-4",
       "title": "20 Recruiting swag ideas candidates will actually use",
       "summary": "Discover 20 recruiting swag ideas for career fairs and campus events, from apparel to desk gear, plus tips on budget, branding, and what candidates keep....",
       "date": "December 14, 2026",
@@ -40,18 +50,8 @@
       "readTime": "1 min read",
       "source": "Printful Blog",
       "url": "https://www.printful.com/blog/recruiting-swag-ideas"
-    },
-    {
-      "id": "Printful Blog-4",
-      "title": "How to make t-shirt designs: The complete step-by-step guide",
-      "summary": "Learn how to make t-shirt designs step by step: find ideas, pick the right shirt, compare printing methods, prep your file, and test before you sell or wear....",
-      "date": "December 14, 2026",
-      "category": "Platform Update",
-      "readTime": "1 min read",
-      "source": "Printful Blog",
-      "url": "https://www.printful.com/blog/how-to-create-a-t-shirt-design"
     }
   ],
-  "lastUpdated": "2026-12-16T09:40:21.833Z",
+  "lastUpdated": "2026-12-16T19:44:24.632Z",
   "source": "RSS feeds (GitHub Actions)"
 }
