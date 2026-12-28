@@ -3,6 +3,26 @@
   "data": [
     {
       "id": "Printful Blog-0",
+      "title": "Independent Trading Co. review: Is it worth it for your brand in 2026?",
+      "summary": "An Independent Trading company sweatshirt and hoodie review covering quality, fit, durability, and price, plus how to sell its blanks with Printful’s print-on-demand fulfillment....",
+      "date": "December 28, 2026",
+      "category": "Platform Update",
+      "readTime": "1 min read",
+      "source": "Printful Blog",
+      "url": "https://www.printful.com/blog/independent-trading-co-review"
+    },
+    {
+      "id": "Printful Blog-1",
+      "title": "50 Surprisingly creative merch ideas + examples",
+      "summary": "Explore 50 creative merch ideas for bands, creators, and brands – with real examples and tips to create custom merch your fans will love....",
+      "date": "December 28, 2026",
+      "category": "Platform Update",
+      "readTime": "1 min read",
+      "source": "Printful Blog",
+      "url": "https://www.printful.com/blog/merch-ideas"
+    },
+    {
+      "id": "Printful Blog-2",
       "title": "10 Best custom t-shirt websites: Where to order and sell your shirts",
       "summary": "Compare the 10 best custom t-shirt websites for single shirts, group orders, and selling your own designs, with pros, cons, and minimums....",
       "date": "December 23, 2026",
@@ -12,7 +32,7 @@
       "url": "https://www.printful.com/blog/best-custom-t-shirt-websites"
     },
     {
-      "id": "Printful Blog-1",
+      "id": "Printful Blog-3",
       "title": "23 Corporate gift ideas for any occasion (2026)",
       "summary": "Explore 23 corporate gift ideas for employees and clients, plus budget tips, the latest gifting trends, and holiday picks....",
       "date": "December 21, 2026",
@@ -22,7 +42,7 @@
       "url": "https://www.printful.com/blog/corporate-gift-ideas"
     },
     {
-      "id": "Printful Blog-2",
+      "id": "Printful Blog-4",
       "title": "28 Employee anniversary gift ideas to celebrate every milestone",
       "summary": "Browse 28 employee anniversary gift ideas by years of service, with prices, personalization options, and an easy way to ship to your team....",
       "date": "December 21, 2026",
@@ -30,28 +50,8 @@
       "readTime": "1 min read",
       "source": "Printful Blog",
       "url": "https://www.printful.com/blog/employee-anniversary-gift-idea"
-    },
-    {
-      "id": "Printful Blog-3",
-      "title": "How to find dropshipping products that sell: A beginner’s guide",
-      "summary": "Learn how to find dropshipping products that sell. Use Google Trends, social media, ad libraries, and product research tools to spot winning products early....",
-      "date": "December 21, 2026",
-      "category": "Platform Update",
-      "readTime": "1 min read",
-      "source": "Printful Blog",
-      "url": "https://www.printful.com/blog/how-to-find-dropshipping-products"
-    },
-    {
-      "id": "Printful Blog-4",
-      "title": "Small business branding: 6 Steps to build a standout brand in 2026",
-      "summary": "Create small business branding customers remember. Six steps covering strategy, visual identity, style guides, costs, and five brands worth studying....",
-      "date": "December 21, 2026",
-      "category": "Platform Update",
-      "readTime": "1 min read",
-      "source": "Printful Blog",
-      "url": "https://www.printful.com/blog/small-business-branding"
     }
   ],
-  "lastUpdated": "2026-12-28T09:08:58.410Z",
+  "lastUpdated": "2026-12-28T20:30:19.659Z",
   "source": "RSS feeds (GitHub Actions)"
 }
